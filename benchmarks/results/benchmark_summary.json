@@ -1,0 +1,40 @@
+{
+  "scenarios": [
+    {
+      "scenario": "clean",
+      "trials": 5,
+      "naive_consistency_rate": 1.0,
+      "temporal_consistency_rate": 1.0,
+      "temporal_mean_ms": 281.57,
+      "temporal_retries_recovered": 0,
+      "temporal_duplicates_blocked": 0
+    },
+    {
+      "scenario": "transient_outage",
+      "trials": 5,
+      "naive_consistency_rate": 0.0,
+      "temporal_consistency_rate": 1.0,
+      "temporal_mean_ms": 2081.36,
+      "temporal_retries_recovered": 10,
+      "temporal_duplicates_blocked": 0
+    },
+    {
+      "scenario": "duplicate_flood",
+      "trials": 5,
+      "naive_consistency_rate": 0.0,
+      "temporal_consistency_rate": 1.0,
+      "temporal_mean_ms": 114.46,
+      "temporal_retries_recovered": 0,
+      "temporal_duplicates_blocked": 15
+    },
+    {
+      "scenario": "mid_saga_crash_compensate",
+      "trials": 5,
+      "naive_consistency_rate": 0.0,
+      "temporal_consistency_rate": 1.0,
+      "temporal_mean_ms": 448.58,
+      "temporal_retries_recovered": 0,
+      "temporal_duplicates_blocked": 0
+    }
+  ]
+}

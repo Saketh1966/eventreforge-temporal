@@ -1,0 +1,5 @@
+scenario,trials,naive_consistency_rate,temporal_consistency_rate,temporal_mean_ms,temporal_retries_recovered,temporal_duplicates_blocked
+clean,5,1.0,1.0,281.57,0,0
+transient_outage,5,0.0,1.0,2081.36,10,0
+duplicate_flood,5,0.0,1.0,114.46,0,15
+mid_saga_crash_compensate,5,0.0,1.0,448.58,0,0
